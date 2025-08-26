@@ -17,35 +17,35 @@ cheat rust 236 devblog
 ### ALKAD RUST
 **SUPERIORITY LAST UPDATE**
 
-![image](https://imgur.com/a/Xq5YVQ0)
+https://imgur.com/a/Xq5YVQ0
 
 ---
 
 ### 236 devblog
 **catcheat.crack.by.frashkey.dll**
 
-![image](https://imgur.com/a/KL8tMxY)
+https://imgur.com/a/KL8tMxY
 
 ---
 
 ### 247 devblog
 **Hydrogenesis.dll**
 
-![image](https://imgur.com/a/Vf6md1u)
+https://imgur.com/a/Vf6md1u
 
 ---
 
 ### plusminus (до 3 Дек 2021)
 **3dec_2021_plusminus.dll**
 
-![image](https://imgur.com/undefined)
+https://imgur.com/undefined
 
 ---
 
 ### Rmacros (Детект)
 **Macro_Detect_Licension_now.exe**
 
-![image](https://imgur.com/a/Jeq65Jv)
+https://imgur.com/a/Jeq65Jv
 
 ---
 
@@ -67,7 +67,7 @@ cheat rust 236 devblog
 
 
 ## cleaner.bat
-![image](https://imgur.com/iiUDz5E)
+https://imgur.com/iiUDz5E
 **Крякнутый батник для глубокой очистки Windows от следов читов и игровой активности.**
 
 - Удаляет временные файлы, логи, кэш, prefetch и другие следы.
